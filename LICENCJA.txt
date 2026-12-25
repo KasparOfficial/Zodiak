@@ -1,0 +1,35 @@
+﻿LICENCJA TESTOWA GRY "3D ZODIAK"
+Wersja 1.0, 25 grudnia 2026
+
+Copyright (c) 2026 Michał Pietz. Wszelkie prawa zastrzeżone.
+Twórcą gry "3D Zodiak" jest Michał Pietz (dalej: Twórca).
+
+1. CZEGO DOTYCZY LICENCJA
+Licencja obejmuje grę "3D Zodiak": program, kod źródłowy, mapy, postacie, grafikę, dźwięk, teksty i dokumentację (dalej: Gra), w zakresie, w jakim prawa do nich ma Twórca.
+
+2. CO WOLNO
+W czasie pierwszych testów Gry możesz bezpłatnie zainstalować ją i uruchamiać, żeby w nią grać i ją sprawdzać, sam lub z innymi testerami.
+
+3. CZEGO NIE WOLNO
+Bez pisemnej zgody Twórcy nie wolno:
+a) zmieniać kodu ani zawartości Gry na potrzeby własnych lub cudzych projektów,
+b) używać kodu lub zawartości Gry, w całości lub w części, w innych projektach,
+c) rozpowszechniać Gry w zmienionej postaci, odpłatnie ani bezpłatnie,
+d) usuwać ani zmieniać informacji o Twórcy i tej licencji.
+Niezmienioną kopię Gry możesz przekazać innemu testerowi wyłącznie bezpłatnie i razem z tą licencją.
+
+4. PRAWA TWÓRCY
+Licencja nie przenosi żadnych praw do Gry. Wszystkie prawa, których ta licencja wyraźnie nie udziela, pozostają przy Twórcy.
+
+5. CZAS TRWANIA
+Licencja obowiązuje w okresie pierwszych testów Gry. Twórca może go zakończyć, ogłaszając to testerom. Naruszenie punktu 3 kończy licencję od razu. Po jej zakończeniu należy przestać używać Gry i usunąć jej kopie.
+
+6. WERSJA TESTOWA
+Gra jest wersją testową i jest udostępniana w takim stanie, w jakim jest. Może zawierać błędy i tracić zapisane postępy. Twórca nie odpowiada za szkody wynikłe z jej używania w najszerszym zakresie, na jaki pozwala prawo. Licencja nie ogranicza praw, których zgodnie z prawem nie można ograniczyć.
+
+7. ELEMENTY INNYCH AUTORÓW
+Gra korzysta z Unreal Engine i materiałów innych autorów, w tym modeli i animacji z gry Paragon udostępnionych przez Epic Games oraz materiałów na licencji CC0. Obowiązują dla nich ich własne licencje, a ta licencja ich nie zmienia ani nie ogranicza.
+Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+8. PRAWO
+Do licencji stosuje się prawo polskie.
